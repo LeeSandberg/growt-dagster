@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "growt-dagster"
+version = "0.1.0"
+description = "Growt structural audit resource and assets for Dagster"
+readme = "README.md"
+license = "MPL-2.0"
+requires-python = ">=3.9"
+dependencies = [
+    "growt-client>=0.2.0",
+    "dagster>=1.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "dagster[test]"]
+
+[tool.setuptools.packages.find]
+include = ["dagster_growt*"]
